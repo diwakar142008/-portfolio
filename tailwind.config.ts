@@ -11,26 +11,26 @@ const config: Config = {
     extend: {
       colors: {
         primary: {
-          DEFAULT: "#00E5FF",
-          foreground: "#0a0a0f",
+          DEFAULT: "#C6F36B",
+          foreground: "#0B0E11",
         },
         secondary: {
-          DEFAULT: "#7C3AED",
-          foreground: "#ffffff",
+          DEFAULT: "#9EAFFF",
+          foreground: "#F2F4EE",
         },
         accent: {
-          DEFAULT: "#00FFA3",
-          foreground: "#0a0a0f",
+          DEFAULT: "#E4E9DF",
+          foreground: "#0B0E11",
         },
-        background: "#0a0a0f",
-        foreground: "#ffffff",
+        background: "#0B0E11",
+        foreground: "#F2F4EE",
         muted: {
-          DEFAULT: "rgba(20, 20, 35, 0.6)",
-          foreground: "#b0b0c0",
+          DEFAULT: "#171D20",
+          foreground: "#9AA49E",
         },
         card: {
           DEFAULT: "rgba(20, 20, 35, 0.6)",
-          foreground: "#ffffff",
+          foreground: "#F2F4EE",
         },
       },
       fontFamily: {
