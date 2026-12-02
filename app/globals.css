@@ -237,3 +237,116 @@
   outline: 2px solid #00e5ff;
   outline-offset: 2px;
 }
+
+
+/* Refined portfolio theme */
+:root {
+  --background: #0b0e11;
+  --foreground: #f2f4ee;
+  --primary: #c6f36b;
+  --secondary: #9eafff;
+  --accent: #e4e9df;
+  --muted: #171d20;
+  --muted-foreground: #9aa49e;
+  --card: #12191c;
+  --card-foreground: #f2f4ee;
+  --border: rgba(226, 235, 224, 0.11);
+}
+
+html { scroll-behavior: smooth; scroll-padding-top: 6rem; }
+body {
+  background: #0b0e11;
+  color: #f2f4ee;
+  letter-spacing: -0.01em;
+}
+::selection { background: rgba(198, 243, 107, .28); color: #f7faef; }
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: #0b0e11; }
+::-webkit-scrollbar-thumb { background: #39443a; border-radius: 99px; }
+::-webkit-scrollbar-thumb:hover { background: #c6f36b; }
+
+.aurora { background: radial-gradient(ellipse at 75% 8%, rgba(158,175,255,.075), transparent 36%), radial-gradient(ellipse at 12% 28%, rgba(198,243,107,.055), transparent 32%); }
+.aurora::before { display: none; }
+.particle, .mouse-gow { display: none !important; }
+#neural-canvas { opacity: .22; pointer-events: none; }
+
+.glass {
+  background: rgba(18, 25, 28, .88);
+  border: 1px solid rgba(226, 235, 224, .1);
+  box-shadow: 0 18px 55px rgba(0,0,0,.16);
+  backdrop-filter: blur(18px);
+}
+.glass-card {
+  border-radius: 18px;
+  background: linear-gradient(145deg, rgba(22,30,32,.96), rgba(16,22,25,.96));
+  border: 1px solid rgba(226,235,224,.1);
+  box-shadow: 0 12px 32px rgba(0,0,0,.14);
+  transition: border-color .25s ease, transform .25s ease, box-shadow .25s ease;
+}
+.glass-card:hover {
+  border-color: rgba(198,243,107,.38);
+  box-shadow: 0 18px 42px rgba(0,0,0,.22);
+  transform: translateY(-3px);
+}
+.gradient-text {
+  background: linear-gradient(105deg, #f2f4ee 10%, #c6f36b 72%, #9eafff 110%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+.btn-primary {
+  background: #c6f36b;
+  color: #10150d;
+  box-shadow: none;
+}
+.btn-primary:hover { background: #d4fa83; box-shadow: 0 10px 26px rgba(198,243,107,.16); }
+.btn-secondary { border-color: rgba(226,235,224,.24); color: #f2f4ee; }
+.btn-secondary:hover { background: rgba(226,235,224,.07); }
+
+nav.fixed {
+  width: min(1120px, calc(100% - 32px));
+  padding: 12px 18px;
+  border-radius: 16px;
+  background: rgba(13,17,19,.88);
+  border-color: rgba(226,235,224,.12);
+  box-shadow: 0 12px 40px rgba(0,0,0,.25);
+}
+nav.fixed > div { justify-content: space-between; flex-wrap: nowrap; }
+.nav-items { scrollbar-width: none; }
+.nav-items::-webkit-scrollbar { display: none; }
+.nav-link { white-space: nowrap; border-radius: 9px !important; }
+.nav-link:hover { background: rgba(198,243,107,.07); }
+section[id] { scroll-margin-top: 6.5rem; }
+section[id] > div { max-width: 1120px; }
+section[id] h2 { letter-spacing: -.045em; }
+section[id] > div > p { color: #9aa49e; }
+#home { padding-top: 7rem; padding-bottom: 5rem; }
+#home h1 { letter-spacing: -.065em; line-height: .98; }
+#home .text-xl.sm\\:text-2xl { max-width: 620px; line-height: 1.5; }
+#home .glass-card { border-radius: 22px; }
+#about .glass-card, #skills .glass-card, #projects .glass-card,
+#experience .glass-card, #achievements .glass-card, #research .glass-card,
+#certifications .glass-card, #github .glass-card, #contact .glass-card {
+  border-color: rgba(226,235,224,.1);
+}
+input, textarea { color: #f2f4ee; }
+input::placeholder, textarea::placeholder { color: #78847d; }
+a { text-underline-offset: 4px; }
+a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible {
+  outline: 2px solid #c6f36b;
+  outline-offset: 3px;
+}
+@media (max-width: 767px) {
+  nav.fixed { top: 10px; padding: 10px 12px; }
+  nav.fixed > div { gap: 12px; }
+  .nav-items { max-width: calc(100vw - 100px); overflow-x: auto; }
+  .nav-link { padding: 7px 9px !important; font-size: 12px !important; }
+  #home { min-height: auto; padding-top: 9rem; padding-bottom: 5rem; }
+  #home h1 { font-size: clamp(3rem, 13vw, 5rem); }
+  section[id] { padding-top: 4.5rem; padding-bottom: 4.5rem; }
+  section[id] h2 { font-size: clamp(2rem, 9vw, 3rem); }
+  .glass-card:hover { transform: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}
