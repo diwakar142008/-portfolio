@@ -242,7 +242,7 @@ function Navigation() {
         <a href="#home" className="text-xl font-bold gradient-text">
           DP
         </a>
-        <div className="hidden md:flex gap-2">
+        <div className="nav-items flex gap-1 overflow-x-auto">
           {navItems.map((item) => (
             <a
               key={item.href}
@@ -1135,7 +1135,7 @@ function GitHubSection() {
           <div className="text-center">
             <Button variant="default" size="lg" asChild>
               <a
-                href="https://github.com"
+                href="https://github.com/diwakar142008142008"
                 target="_blank"
                 rel="noopener noreferrer"
               >
@@ -1261,7 +1261,7 @@ function ContactSection() {
                     <div className="flex-1">
                       <p className="text-muted-foreground text-sm">LinkedIn</p>
                       <a
-                        href="https://linkedin.com"
+                        href="https://www.linkedin.com/in/diwakar142008142008/"
                         target="_blank"
                         rel="noopener noreferrer"
                         className="text-secondary hover:text-accent"
@@ -1277,7 +1277,7 @@ function ContactSection() {
                     <div className="flex-1">
                       <p className="text-muted-foreground text-sm">GitHub</p>
                       <a
-                        href="https://github.com"
+                        href="https://github.com/diwakar142008"
                         target="_blank"
                         rel="noopener noreferrer"
                         className="text-accent hover:text-primary"
